@@ -1,0 +1,5 @@
+{"token":"usdc","amountWei":"1500000","status":"confirmed"}
+{"token":"usdc","amountWei":"500000","status":"pending"}
+{"token":"eth","amountWei":"1000000000000000000","status":"confirmed"}
+{not valid json}
+{"token":"dai","amountWei":"invalid","status":"confirmed"}
